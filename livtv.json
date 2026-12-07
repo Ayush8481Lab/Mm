@@ -1149,8 +1149,8 @@
     "id": "250",
     "category": "Music",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Music_India_MOB/WDVLive/index.mpd",
-    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"hLD9RcI0gWA4yGoUAsL1tn70\",\"kid\":\"3VP0hcI0gsKEpWoUAsh_5e\"},{\"kty\":\"oct\",\"k\":\"mrplFcI0gbgea6oUAsQVTPv0\",\"kid\":\"5mwREcI0gublG5oUAsjQa7\"}],\"type\":\"temporary\"}",
-    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Music_India.png"
+     "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"6ht7yFyIECu_WJ_qjQ-3Wg\",\"kid\":\"JhukPD7dV-KWYucWuIjN1A\"},{\"kty\":\"oct\",\"k\":\"k_jZEWwhRgznnrrwtud8FQ\",\"kid\":\"PGyqsqbZWHe2hl99dUqM8A\"},{\"kty\":\"oct\",\"k\":\"0NZvYx5oP96mxLuh-N_Myw\",\"kid\":\"9Jyn7sSkWJ6rx1K9iXtMWA\"},{\"kty\":\"oct\",\"k\":\"LmWQcAYkrRZ3mO9N9byp4Q\",\"kid\":\"zAh1ivOYXG2PtVMvWSDYVg\"},{\"kty\":\"oct\",\"k\":\"ZqojnsZW2VQzmWqccmprIw\",\"kid\":\"BppsNZGeXIi0-q0evhhb8Q\"}],\"type\":\"temporary\"}",
+"logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Music_India.png"
   },
   {
     "name": "9X Jalwa",

@@ -549,8 +549,7 @@
     "id": "3022",
     "category": "Entertainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Unique_Tv_MOB/WDVLive/index.mpd",
-    "keyId": "fc9f48f9ec80513c9687deb1a6fd061c",
-    "key": "15d9d6704bbf6beb20190a2bc232603f",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"-rnDJRamS6CvTCXsTQyuRA\",\"kid\":\"BE5Cq_dEUIuSSKF3erPdpA\"},{\"kty\":\"oct\",\"k\":\"U_OF6i0ebAD7IjfH-TRhfg\",\"kid\":\"Fir04lnQVpmokrhhGfLXoQ\"},{\"kty\":\"oct\",\"k\":\"f_MGQM3dvR0nFlsSRGBisw\",\"kid\":\"c240-pDxXAS5nyz0cy1ZKA\"},{\"kty\":\"oct\",\"k\":\"4E2wVXt5iKjckjapkyntSA\",\"kid\":\"F2d7T_KAWyGdCwP3WQLmXg\"},{\"kty\":\"oct\",\"k\":\"0SXV73V3_mB9aM1bPKs3Rw\",\"kid\":\"_V1PaJ0jXYOC0vbvvX_q_w\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Unique_Tv.png"
   },{
     "name": "The Q",
@@ -574,8 +573,7 @@
     "id": "3382",
     "category": "Entertainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/EPIC_TV_MOB/WDVLive/index.mpd",
-    "keyId": "0384122132e151639aafddeb8bd1a50b",
-    "key": "f9be8660035eecbca5ae015adb73fe7b",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"uaDkRMp1qGtRccIrKxstJQ\",\"kid\":\"TFviTQdFUTqTUv5uokxFRg\"},{\"kty\":\"oct\",\"k\":\"gc8b7iYhnK0pEFIQDsJMog\",\"kid\":\"xfzkO4frX8-WhOFY5XTeog\"},{\"kty\":\"oct\",\"k\":\"aTjMW_I3Y3hAmPdT_fmjQQ\",\"kid\":\"ayjdtddLV-a_miI8G3NCRQ\"},{\"kty\":\"oct\",\"k\":\"LVMs2ahBgOUz1rp5ATzGuA\",\"kid\":\"OBHF2DBTUb2Tb0MyM8uJXA\"},{\"kty\":\"oct\",\"k\":\"VzWpdMoZba0DwjmkY2q3FQ\",\"kid\":\"u0b2-XmNWDmRiodumNjIMQ\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/EPIC_TV.png"
   },
   {
@@ -599,8 +597,7 @@
     "id": "3383",
     "category": "Entertainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Nazara_MOB/WDVLive/index.mpd",
-    "keyId": "531f0c69be995cc88d05324b15af383f",
-    "key": "d8492685fcdc3d1367e86cfc5b685e07",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"srHbE0yO_hXio4mCuWbRuQ\",\"kid\":\"n4W859iMW7CYdzKF1xrunw\"},{\"kty\":\"oct\",\"k\":\"Ik1UPk0ZXp-q3sgROMTIQA\",\"kid\":\"bX2AtITnWoGqUaW5tpJA5Q\"},{\"kty\":\"oct\",\"k\":\"kq6k0U_fr6owrU47FvYTng\",\"kid\":\"cUfwML2iXFy5IZ-1HQaftQ\"},{\"kty\":\"oct\",\"k\":\"ujEgYPRIpAn2_m34aj9kIQ\",\"kid\":\"GIL43Gw_X4-rjt30GNeI1w\"},{\"kty\":\"oct\",\"k\":\"PwafAUsXJTvMCQ7OtE0Kdg\",\"kid\":\"pDRgxFH0XcCgHAnTMMfTnw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Nazara.png"
   },
   {
@@ -1175,8 +1172,7 @@
     "id": "591",
     "category": "Music",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/E_24_MOB/WDVLive/index.mpd",
-    "keyId": "00ca7fea402a577f9fa7acf42f44af0b",
-    "key": "f2513e4d0a1ad05a97cc36e550cb799d",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"H94QCYkGig3WZCobM5Dhog\",\"kid\":\"kI-_L3WjWBeE82LEASwqbg\"},{\"kty\":\"oct\",\"k\":\"H7zI_JoM8jb1G3gesizTvg\",\"kid\":\"XdsFU-D5Vn6dY0ezi-vOCQ\"},{\"kty\":\"oct\",\"k\":\"iNJFoRQnkf8px28lQBGqxw\",\"kid\":\"aFJpyvIvU9-1IPs1RLuH7g\"},{\"kty\":\"oct\",\"k\":\"guNyIzfu-OmCYcOaFXydqQ\",\"kid\":\"k4xCujfaUrqkG2PvDE75-w\"},{\"kty\":\"oct\",\"k\":\"houvWepr07rmYaNre5MPUA\",\"kid\":\"ei4mI6TZW--CyHFC-eFfLg\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/E_24.png"
   },
   {
@@ -1193,8 +1189,7 @@
     "id": "2064",
     "category": "Music",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Merchant_Records_MOB/WDVLive/index.mpd",
-    "keyId": "abfb2f881f5155d2a91ee8b93846ff6c",
-    "key": "fbc8bd7e0b893cbe0fe6d1683a20c9d6",
+ "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"WcjEqqHvHCGX4vFkGcFBfA\",\"kid\":\"TlavH1AUVj6luyUMaLutzw\"},{\"kty\":\"oct\",\"k\":\"Laiv2RTjQpU1OEb0x2-UEQ\",\"kid\":\"lSsZuiQ3V06MQwaY9kkJ9w\"},{\"kty\":\"oct\",\"k\":\"UxdedIGvNpGrOo_ixpKQoA\",\"kid\":\"h2RHrZznXgSCnARDMEtRzg\"},{\"kty\":\"oct\",\"k\":\"2ztKlqf-vmgXEBxCiSgDVA\",\"kid\":\"sR27yGgsULGOQjJqxTp_vQ\"},{\"kty\":\"oct\",\"k\":\"FWxtnPXpxCnQEb-BDO5ICw\",\"kid\":\"LOc-sTwaUZOkUqLSxe4_Qg\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Merchant_Records.png"
   },
   {
@@ -1202,8 +1197,7 @@
     "id": "2252",
     "category": "Music",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Desi_Music_Station_MOB/WDVLive/index.mpd",
-    "keyId": "0af751488d6c5c8a85822e8f2df2b773",
-    "key": "c7de4bbc383ba63986bff966aee97a7d",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"Gqej4Vs-yAQFzUzXrCqGVg\",\"kid\":\"skEKbVY6WFWAG6al8QWSIg\"},{\"kty\":\"oct\",\"k\":\"knJotMnqcOEFHLCsCkYKjA\",\"kid\":\"_0v5pOlQVkCBk_EvEveTfg\"},{\"kty\":\"oct\",\"k\":\"zEFMjBgFqfm0QVmqJw0WVg\",\"kid\":\"nqq86x7GXeaIpUJDpDSGjg\"},{\"kty\":\"oct\",\"k\":\"dNl4q-q2sawZ6GZL-w9dqw\",\"kid\":\"DwyUK6W6XyiCKU6vbnBzXw\"},{\"kty\":\"oct\",\"k\":\"XwSXMM9YTUAmApJyFYY0hA\",\"kid\":\"ih5PgSgeXjODw6PRdivnOQ\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Desi_Music_Station.png"
   },
   {
@@ -1211,8 +1205,7 @@
     "id": "2753",
     "category": "Music",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/YRF_Music_MOB/WDVLive/index.mpd",
-    "keyId": "bc1fc677aac354d7ad95625feaa6860d",
-    "key": "f2b14b0de7761859e9a3caa196b6c239",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"Ja0dNaD62L8if_Rj72Y7LA\",\"kid\":\"GIi8KktdW-6TvtuytMKC4A\"},{\"kty\":\"oct\",\"k\":\"a1y0cMk_wU7etUKpWdEHhA\",\"kid\":\"V5RSPYGWWUGiU5K_LJG2xw\"},{\"kty\":\"oct\",\"k\":\"Kc8tGnsn5WDIPbDkUCtORQ\",\"kid\":\"WrWYPT7wWTyboluHXYrxbg\"},{\"kty\":\"oct\",\"k\":\"YVRINIIwZ78FMYGlcwn_0Q\",\"kid\":\"adxdzc2EWFCOLjnj6qkJBw\"},{\"kty\":\"oct\",\"k\":\"RnLPyLoeZL1WafWqlbTuPA\",\"kid\":\"1jhPfNaWXuykAzeM-5x9ug\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/YRF_Music.png"
   },
   {
@@ -1328,17 +1321,15 @@
     "id": "2774",
     "category": "Kids",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Power_Kids_TV_MOB/WDVLive/index.mpd",
-    "keyId": "266cbaf7567052c499a5b60cbbb71514",
-    "key": "822ac525677c00ef88fc1c5ef72d385b",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"z487NzanGNsor4iJwnFXDw\",\"kid\":\"000kZlgXV6mvINcCbYs-3g\"},{\"kty\":\"oct\",\"k\":\"uwDUbePJZCCxc5Lenw1yEw\",\"kid\":\"3iGTkMzcWJiHavMu0urUtQ\"},{\"kty\":\"oct\",\"k\":\"mKviN5bMuQXVULJ1HY4nbQ\",\"kid\":\"4Yh0IUKGVMyGSk3LLXcalQ\"},{\"kty\":\"oct\",\"k\":\"R5rFqMKEyllCxdMFsB8w2w\",\"kid\":\"Ax2vdVszUiapeOC6UEbNCA\"},{\"kty\":\"oct\",\"k\":\"2qVlFoijvw4UDp1z3xhFYw\",\"kid\":\"K0VdeQmRV0CC4udkzUkDMw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Power_Kids_TV.png"
   },
   {
-    "name": "Gubbare",
+    "name": "Epic kids",
     "id": "3385",
     "category": "Kids",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Gubbare_MOB/WDVLive/index.mpd",
-    "keyId": "cd89e690aa255ad8ae832a8ab6b72c52",
-    "key": "d2334bc793da0fc97388fea0fcafb052",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"0Id402oljzyAbHzCBcPY_Q\",\"kid\":\"5c_eDZXTXsGWDPRAzZv_gg\"},{\"kty\":\"oct\",\"k\":\"B0-PgG5RDFTXZojiAsU0pw\",\"kid\":\"YfCSHgZPWWSZkAH81E2y6w\"},{\"kty\":\"oct\",\"k\":\"8XcsUqg2etOmkxYOuxm8pg\",\"kid\":\"vQ0bszxdXIW-ONUumRy4KA\"},{\"kty\":\"oct\",\"k\":\"sWoo_hBn3u2ZChcS9zKWkw\",\"kid\":\"k2f5s050UrGk2HHFMJ5NPQ\"},{\"kty\":\"oct\",\"k\":\"82kili7DEgqNm81yMI0bhA\",\"kid\":\"VfZWaMbxU9iRg67VxsJTzA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gubbare.png"
   },
   {
@@ -1445,8 +1436,7 @@
     "id": "3384",
     "category": "Bhojpuri",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Filamchi_Bhojpuri_MOB/WDVLive/index.mpd",
-    "keyId": "cff5580392c052a78302a940e350b02b",
-    "key": "c4983c9e5cb98a14973664d0791a15bb",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"S3QLyWxKK2HO4eDpdamm7A\",\"kid\":\"ch4Q9iErVH-YTapC0sWsLA\"},{\"kty\":\"oct\",\"k\":\"KSAlO59QRyjJ6Pih2tJtvA\",\"kid\":\"7SHeZQmTXvGC2ApIrvbuUg\"},{\"kty\":\"oct\",\"k\":\"PTGbDpyhNkPlvL59trW12Q\",\"kid\":\"IEqWdQyGW3-9TqyjbEfYJQ\"},{\"kty\":\"oct\",\"k\":\"NuLOc_0xEDnXG8_9TKJ1zQ\",\"kid\":\"unPj8fGkXKaYidGHclm7xA\"},{\"kty\":\"oct\",\"k\":\"IOYvj5jC_VytPCXmx13lUg\",\"kid\":\"3TusJ4vMWKywgC-kzUjgUg\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Filamchi_Bhojpuri.png"
   },
   {

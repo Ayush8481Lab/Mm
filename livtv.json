@@ -1149,7 +1149,7 @@
     "id": "250",
     "category": "Music",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Music_India_MOB/WDVLive/index.mpd",
-"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"hLD9RcI0gWA4yGoUAsL1tn70\",\"kid\":\"3VP0hcI0gsKEpWoUAsh_5e\"},{\"kty\":\"oct\",\"k\":\"KmCc1cI0g_b3RqoUAs0QsGf0\",\"kid\":\"RTFOEcI0gGI6D5oUAs79v4\"},{\"kty\":\"oct\",\"k\":\"KxWw2cI0g_mLlroUAs0bAag0\",\"kid\":\"2MlGEcI0grBa75oUAsg2Pw\"},{\"kty\":\"oct\",\"k\":\"HlVAXcI0g8aK1MoUAsxP_qB0\",\"kid\":\"H6ojEcI0g8vdY5oUAsxkSN\"},{\"kty\":\"oct\",\"k\":\"mrplIcI0gbgea9oUAsQVTPy0\",\"kid\":\"5mwREcI0gublG5oUAsjQa7\"}],\"type\":\"temporary\"}",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"hLD9RcI0gWA4yGoUAsL1tn70\",\"kid\":\"3VP0hcI0gsKEpWoUAsh_5e\"},{\"kty\":\"oct\",\"k\":\"mrplFcI0gbgea6oUAsQVTPv0\",\"kid\":\"5mwREcI0gublG5oUAsjQa7\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Music_India.png"
   },
   {

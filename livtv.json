@@ -1947,8 +1947,7 @@
     "id": "821",
     "category": "Infotainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SonyBBCEarthHin_MOB/WDVLive/index.mpd",
-    "keyId": "0d533dd92ca057ce85910fbb98be77d5",   
-    "key": "442690c7c5852ca7c63b63d483ab6bc3",   
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"7wdVk-7K7OI1B7frgUErow\",\"kid\":\"-2z4Gm4hXdGBxSxNNfwbDg\"},{\"kty\":\"oct\",\"k\":\"x-ekDJQ0ym-HQcK-Z7HC3A\",\"kid\":\"0mep-xXoUQWd8BIZ0hPx-Q\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyBBCEarthHin.png"
   },
   {

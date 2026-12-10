@@ -3,7 +3,7 @@
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://api-jiotv.media.jio.com/key-delivery/v4/widevine?lt=st=1796885790~exp=1796886390~lvf=streaming~stm.ld=0~streamType=live~id=20260810_5000000907~hmac=7f11813d5e626baafabba18eef8b4e6648596d1d71558fe054f1812f6c5f605b
+#KODIPROP:inputstream.adaptive.license_key=http://127.0.0.1:8080/jiol.php?url=https%3A%2F%2Fapi-jiotv.media.jio.com%2Fkey-delivery%2Fv4%2Fwidevine%3Flt%3Dst%3D1796898844~exp%3D1796899444~lvf%3Dstreaming~stm.ld%3D0~streamType%3Dlive~id%3D20260810_5000000907~hmac%3D9e6cab700a1e1c8ae4a2eca32322f714e44bf8c2b926905fc3814d3055be862a
 https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_MOB/WDVLive/index.mpd?minrate=80000&maxrate=2024000&__hdnea__=st=1796812248~exp=1796898648~acl=/bpk-tv/Star_Sports_1_Hindi_MOB/WDVLive/*~hmac=58569d39f839952387c9bc02e6dbd1c9fafb023a5c20bc4ac88fb1ec5638ff1b
 #EXTINF:-1 tvg-id="144" tvg-name="Colors HD" tvg-logo="http://localhost:5350/jtvimage/ColorsHD1.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Colors HD
 #KODIPROP:inputstream=inputstream.adaptive

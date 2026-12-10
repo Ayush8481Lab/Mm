@@ -3,11 +3,11 @@
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://jiotvegp.vercel.app/api/Zee?id=HE_E_10086
-https://d2o8pibksxtln6.cloudfront.net/live/media/And_Tv_HD/dash/And_Tv_HD.mpd
+#KODIPROP:inputstream.adaptive.license_key=https://tv.media.jio.com/proxy?provider=reliance&content_id=9899988050&__hdnea__=st=1796884158~exp=1796887758~acl=/bpk-tv/ColorsHD_BTS/WDVLive/*~hmac=f6416957a06f5a92773463b212cd087a121957c84545f7ab6a4b31e5da1c35f7
+https://jiotvpllive.cdn.jio.com/bpk-tv/ColorsHD_BTS/WDVLive/index.mpd?__hdnea__=st=1796884158~exp=1796887758~acl=/bpk-tv/ColorsHD_BTS/WDVLive/*~hmac=f6416957a06f5a92773463b212cd087a121957c84545f7ab6a4b31e5da1c35f7
 #EXTINF:-1 tvg-id="144" tvg-name="Colors HD" tvg-logo="http://localhost:5350/jtvimage/ColorsHD1.png" tvg-language="Hindi" tvg-type="Entertainment" group-title="Entertainment", Colors HD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=http://localhost:5350/live/key/144
-http://localhost:5350/live/mpd/144
+#KODIPROP:inputstream.adaptive.license_key=https://tv.media.jio.com/proxy?provider=reliance&content_id=9899988040&__hdnea__=st=1796884524~exp=1796884644~acl=/*~hmac=44634cea613c7cf66e61703d238aac531a16444d76e62bcb07db40161d2a9c8f
+jiotvmblive.cdn.jio.com/bpk-tv/Aaj_Tak_MOB/WDVLive/index.mpd?__hdnea__=st=1796882849~exp=1796904449~acl=/*~hmac=5e3181793cd76674f59f238afb98837fd636383f06e3f1d158a3c8d8b1357732

@@ -677,7 +677,7 @@
     "name": "Star Sports 2 Hindi",
     "id": "1985",
     "category": "SPORTS",
-    "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sports18_1_SD_BTS/WDVLive/index.mpd",
+    "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Hin_BTS/WDVLive/index.mpd",
     "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"uXn7-EC1yYRzPSiq9oN2Lg\",\"kid\":\"-a8i9tdvX12Yo17tf8NSkg\"},{\"kty\":\"oct\",\"k\":\"kT3pXLqR6tvu6XhIghhfcA\",\"kid\":\"0g-k9JH_XnSktbFJyu05ew\"},{\"kty\":\"oct\",\"k\":\"i28AGZcV5ec2_JcOLoh3CQ\",\"kid\":\"9S2Oa0PJXue10QksEnBJvA\"},{\"kty\":\"oct\",\"k\":\"mMxm9W2ppOgWP1-DHwPNQw\",\"kid\":\"tK4lmaM_XLyO_yFvgihM7w\"},{\"kty\":\"oct\",\"k\":\"vnhPiflRMzPHYhkAx6HYmw\",\"kid\":\"YCziLdyZXUSV0Qwa3uuOjA\"}],\"type\":\"temporary\"}",
     "logo": "https://img.media.jio.com/tvpimages/57/17/302124_1749130246443_l_medium.jpg"
   },

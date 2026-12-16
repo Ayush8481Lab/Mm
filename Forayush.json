@@ -37,7 +37,7 @@
     "name": "Zee Cinema",
     "id": "484",
     "category": "Movies",
-    "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd",
+    "url": "https://jiotvcod.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd",
     "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"fgiX7NhAKPIH-bxNya8SGw\",\"kid\":\"LEaEYrSgUZ6EGOSPskXldg\"},{\"kty\":\"oct\",\"k\":\"aYTWaMnWC6K90LMRJN6IhA\",\"kid\":\"cvWxBIHGWDW8lpUlsfxsAg\"},{\"kty\":\"oct\",\"k\":\"6y9E530F93AODk-2IVPwNA\",\"kid\":\"iEk1IXgZWOqhgYJ0rPXozg\"},{\"kty\":\"oct\",\"k\":\"nflD6KUmJjpo5y8OjWQf2g\",\"kid\":\"olnq9ujSXda6lT_-6NvvxA\"},{\"kty\":\"oct\",\"k\":\"URBkt47WAA3pc_oTZrIOHQ\",\"kid\":\"fWt_0ZC1WZONrkuj22h2-A\"}],\"type\":\"temporary\"}",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/Zee_Cinema_logo.png"
   },

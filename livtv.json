@@ -14,8 +14,7 @@
     "id": "476",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SonyMAX_MOB/WDVLive/index.mpd",
-    "keyId": "9d2bfb4c9aa45ac488bd92ec0e351217",
-    "key": "c980b395f0be528c4233417ef6305274",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"e1iRC06CSl5ekJulAY9-tg\",\"kid\":\"oF6zGvjoXBaw9ZQD11Kt7w\"},{\"kty\":\"oct\",\"k\":\"Zn5_cTBA7JAOW8Vl7BHf_Q\",\"kid\":\"Fqx4xm8WVl-l4wp1b9PLEw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX.png"
   },
   
@@ -97,8 +96,7 @@
     "id": "3418",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SonyMAX1_MOB/WDVLive/index.mpd",
-    "keyId": "7d1893ecbbef5872a37dfadbbc304bb9",
-    "key": "dcbcecbf01a838c3336d732a40296efb",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"g_pt00iC4uoUVNnGmwCfwQ\",\"kid\":\"8IZP3r_RU6maWXTnVCkViQ\"},{\"kty\":\"oct\",\"k\":\"QjzJCb-C2WobA47NdASZzQ\",\"kid\":\"5P3CRbUdUouhkWsKog4e2A\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX1.png"
   },
   {
@@ -106,8 +104,7 @@
     "id": "483",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SonyMAX2_MOB/WDVLive/index.mpd",
-    "keyId": "18e4c354db7c506d996698caeced99d0",
-    "key": "bba5064a2c162761bb92a15170c88b75",
+  "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"Rdhfh51hIJGYY6S9ROERCw\",\"kid\":\"ANArFQWlU4mNKmVHsd01Tg\"},{\"kty\":\"oct\",\"k\":\"kj8r7MYITugJLpk4UaS3zQ\",\"kid\":\"3lU0fo08VLaeHokPZkAs7w\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX2.png"
   },
   {
@@ -360,8 +357,7 @@
     "id": "289",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_Max_SD_MOB/WDVLive/index.mpd",
-    "keyId": "6b10cbf1a7e157918c13d61dc00eba49",
-    "key": "31f3aa0d7a85fa5a868fb5b3931ad9b3",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"Jd01AhwunBnpL7M5W8j80w\",\"kid\":\"wY4XStJ_Xd22VXVRBV6Iow\"},{\"kty\":\"oct\",\"k\":\"9irWO9C5ZT0PD-JHOv6iJQ\",\"kid\":\"azRNFihUX1edKRGEiAvRSA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png"
   },
   
@@ -504,8 +500,7 @@
     "id": "1396",
     "category": "Entertainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_SD_MOB/WDVLive/index.mpd",
-    "keyId": "041a2752e99f5c6c8d4835fe221e16de",
-    "key": "73bc7d13c8beb7aa7f798e717544e005",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"jN6rjdOhp5MZjDcaR9wCIQ\",\"kid\":\"fYb-EQxbUCaTBYf0NziMsQ\"},{\"kty\":\"oct\",\"k\":\"mUwXJLluSafIIEaCE2oWVA\",\"kid\":\"rgxh2kccWCaI6wEeYYDYvA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SD.png"
   },
   {
@@ -513,8 +508,7 @@
     "id": "291",
     "category": "Entertainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_HD_MOB/WDVLive/index.mpd",
-    "keyId": "9063389dd6725b0fa334b63659ffde92",
-    "key": "2f04545e013a444631b51d2d3feb8e9b",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"9z6XqRZgLC_peek09fwHvw\",\"kid\":\"I3c9StAPVeqdQNx-JXpAYg\"},{\"kty\":\"oct\",\"k\":\"J-NW2zsGMWNhC2ysKKY3NA\",\"kid\":\"VAMCaGQwXD2KrUZujlJCvg\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png"
   },
   {
@@ -522,8 +516,7 @@
     "id": "154",
     "category": "Entertainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_SAB_MOB/WDVLive/index.mpd",
-    "keyId": "ba4d9b38517552de9654d3652d27933b",
-    "key": "31e7cbf3d289d3116386457ed8bac3a2",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"xXNPEaBQTUSd7OTGqyYXXw\",\"kid\":\"bED5mqd-VLm0qyfGecnLnA\"},{\"kty\":\"oct\",\"k\":\"wa4eUHWRYFK0P4R4dJhwoA\",\"kid\":\"KTZwn47WWPeh7ro9LVT1fA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB.png"
   },
   {
@@ -531,8 +524,7 @@
     "id": "471",
     "category": "Entertainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SonySAB_MOB/WDVLive/index.mpd",
-    "keyId": "f223cf2122d7510da9fcec6e523ffba1",
-    "key": "c55848470f58d3bd934fbfe844522b0e",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"AGjkSXq1mYTvGR_MInrxbA\",\"kid\":\"evdpZZjpWIKJpUufJ_rCeA\"},{\"kty\":\"oct\",\"k\":\"2tK6DgfBShfk6uwKfOmJRA\",\"kid\":\"2-IobR9BWPaTNwQdZh0y-g\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonySAB.png"
   },
   {
@@ -540,8 +532,7 @@
     "id": "474",
     "category": "Entertainment",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SonyPAL_MOB/WDVLive/index.mpd",
-    "keyId": "5b5b4b88f3005b0489034d25478292eb",
-    "key": "a401861fb99d6e41c9d9e309ca9837b3",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"YymnOE7cUSGVwk1-1LpRRw\",\"kid\":\"TxlXOWHaUXaQj0iNwVVTXQ\"},{\"kty\":\"oct\",\"k\":\"zFptAlTFYk1tpSur7Wul1Q\",\"kid\":\"6c1uSFfNV0OnetUxcy7Y0Q\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyPAL.png"
   },
   {

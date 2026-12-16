@@ -106,5 +106,13 @@
     "keyId": "bc1fc677aac354d7ad95625feaa6860d",
     "key": "f2b14b0de7761859e9a3caa196b6c239",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/YRF_Music.png"
+  },
+  {
+    "name": "Colors HD",
+    "id": "144",
+    "category": "Shows",
+    "url": "https://jiotvcod.cdn.jio.com/bpk-tv/ColorsHD_BTS/WDVCatchup/index.mpd",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"YmGflu2-kqMZRP_HzAkP5w\",\"kid\":\"HXqDRb3VUjqSx5Kfv_MOrg\"},{\"kty\":\"oct\",\"k\":\"K6_m7Imzkgv5Vm8o9W7taw\",\"kid\":\"WaLUZzyXW8aQxbVC_NzAWw\"},{\"kty\":\"oct\",\"k\":\"qddqaW2-Xy2b5PYUXCEyAA\",\"kid\":\"1wxHWGYOWjylqGd5udvVEA\"},{\"kty\":\"oct\",\"k\":\"31t6QPuC9C5JQCDfJ2FoiQ\",\"kid\":\"AqzPlhqiUp6j76EJHcrurw\"},{\"kty\":\"oct\",\"k\":\"j_edCzDPebaaZZOMTeliZQ\",\"kid\":\"15WvyMJ1VW69krWYvJYxgQ\"}],\"type\":\"temporary\"}",
+    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/YRF_Music.png"
   }
 ]

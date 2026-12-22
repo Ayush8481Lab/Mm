@@ -53,8 +53,7 @@
     "id": "1477",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsCineplexHD_MOB/WDVLive/index.mpd",
-    "keyId": "7a0d94be007c539e8a13b0e173f867e9",
-    "key": "280f0d8523e9ee2d96a3eb009f8a127f",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"oaFoXlYxKu9QsrJ3MWrK1Q\",\"kid\":\"TJNT4PYjX9uAFpgIHkt65A\"},{\"kty\":\"oct\",\"k\":\"ZnXmgSlHWrQ_R_CdgvR_Gw\",\"kid\":\"D1nE50wEUXCw8k9rqYfkzQ\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexHD.png"
   },
 
@@ -804,8 +803,7 @@
     "id": "173",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Aaj_Tak_MOB/WDVLive/index.mpd",
-    "keyId": "569a346e50755a89afda4b7e5f47832e",
-    "key": "81941582803cabe21a8b080189089004",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"URPeqH7z5gmmqw7uwUEJmQ\",\"kid\":\"LjvIvhTpVyGEcxYSKz7gRw\"},{\"kty\":\"oct\",\"k\":\"D9pQ3_LSPEvH4Iz2CTZgag\",\"kid\":\"RxXZB-jBVj264qJwIfJ5-A\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Aaj_Tak.png"
   },
   {
@@ -813,8 +811,7 @@
     "id": "177",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ABP_News_India_MOB/WDVLive/index.mpd",
-    "keyId": "8b8532e659a15d4ebfdb9675267140dd",
-    "key": "5543d80c89009902be168fcde8b561b2",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"We2HpsRk63EOLgoU3uHVzQ\",\"kid\":\"elApBQG2UDq_tlktZc6vtA\"},{\"kty\":\"oct\",\"k\":\"ShkK7V4V7CP1PcxCPTJZYg\",\"kid\":\"_ItjIPpiXvStEibcc6JaHg\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_News_India.png"
   },
   {
@@ -831,8 +828,7 @@
     "id": "231",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/IBN_7_MOB/WDVLive/index.mpd",
-    "keyId": "e0d451b9b99153e8a69bdf8c5230ab8f",
-    "key": "0380f97460459a2aeea5f21a2cc363b3",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"TTbTOARTuM7Vtvlk2riwlw\",\"kid\":\"oggT5RPTXouVJnyPRLBQ0g\"},{\"kty\":\"oct\",\"k\":\"lEyDFjVH4WHYiXR8jR32Nw\",\"kid\":\"QjdGNi-eUzeVkf_sx6wrMg\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/IBN_7.png"
   },
   {
@@ -840,8 +836,7 @@
     "id": "3483",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/amarujala_MOB/WDVLive/index.mpd",
-    "keyId": "a640733351845aeea5931e691e94ecc0",
-    "key": "10e5c2809b907cf450660ea0865f9cfc",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"HAoC2UckZlhjd23icDuq5Q\",\"kid\":\"zRddb3PsXNyMqVA413lByw\"},{\"kty\":\"oct\",\"k\":\"fhFQtdqXBOjb11tl3elUxA\",\"kid\":\"ZHVPQhnTUIa0HOMARnV5Ag\"}],\"type\":\"temporary\"}",
     "logo": "https://img.media.jio.com/tvpimages/72/20/304109_1769181242264_l_medium.jpg"
   },
   {
@@ -849,8 +844,7 @@
     "id": "235",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/India_TV_MOB/WDVLive/index.mpd",
-    "keyId": "e154e00d8e0b5127b0825777e5226c59",
-    "key": "4a27d9f180d16094146e55e1f3fb198b",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"PTHetiYP2mL4H62fH9exPA\",\"kid\":\"gd8tB_-SXiyCHE-y-nVoMA\"},{\"kty\":\"oct\",\"k\":\"JqNEW4qNBP8ZtlNAw-ck5A\",\"kid\":\"ySpjSs2lWdKKUB2i0VfUJw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/India_TV.png"
   },
   {
@@ -858,8 +852,7 @@
     "id": "258",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/NDTV_India_MOB/WDVLive/index.mpd",
-    "keyId": "ee104f22af7759e198e7d37539c41047",
-    "key": "c1dbca553be670e76b01f23f06e72917",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"RwlSfnh7T6TdIKqfMBcRrA\",\"kid\":\"uJfFXbp5XpOs3Ob_E2gpqA\"},{\"kty\":\"oct\",\"k\":\"chuIXaoAE56N8by-oAi2qQ\",\"kid\":\"7musHTEuUlaRzHRGbcfuLQ\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_India.png"
   },
   {
@@ -867,9 +860,8 @@
     "id": "501",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/News_24_MOB/WDVLive/index.mpd",
-    "keyId": "200e875833725c1d8913a1cb40d1a2cc",
-    "key": "a19c3e308ee9b75e0c933574f660bde1",
-    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_24.png"
+     "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"IKih8fUwTkOuuuTxxpLM8g\",\"kid\":\"ov1Lkcu1XwGpv5sU5hTKhw\"},{\"kty\":\"oct\",\"k\":\"DGUkNO5qG6fa3bdE_YxQJA\",\"kid\":\"HFVV9aKuWhGeg0jun4VKqw\"}],\"type\":\"temporary\"}",
+"logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_24.png"
   },
   {
     "name": "Good News Today",
@@ -885,8 +877,7 @@
     "id": "499",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/News_Nation_MOB/WDVLive/index.mpd",
-    "keyId": "9a3ff4042ac95fca86ed647d98d955d2",
-    "key": "072583c98a32adde4a9e496d352d57ee",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"f53rwjadezIV5fhzFd74cA\",\"kid\":\"nfly3Eo6Xq2RD-HjllpMCA\"},{\"kty\":\"oct\",\"k\":\"m3HQYn5DXIOMpyIDAUVWaA\",\"kid\":\"TOEb_qVrUH6xFG4rYZJ_hQ\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_Nation.png"
   },
   {
@@ -894,8 +885,7 @@
     "id": "504",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_News_MOB/WDVLive/index.mpd",
-    "keyId": "643816b8692553f7af08ed5dbe9585bb",
-    "key": "e2136ac8b8b57f625140e586fc8224c8",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"56bEDlViaQo3PrWE5jYPGA\",\"kid\":\"sE0LTmmIU6mJwZ8QNz7mtg\"},{\"kty\":\"oct\",\"k\":\"YOEM4U8tIOLyrOATsHOTGQ\",\"kid\":\"NbSDLprgVfORg-tSLlqebQ\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_News.png"
   },
   {
@@ -916,15 +906,7 @@
     "key": "null",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_State_UK_UP.png"
   },
-  {
-    "name": "Today 24 News UPUK",
-    "id": "3066",
-    "category": "News",
-    "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Today_TV24_UPUK_MOB/WDVLive/index.mpd",
-    "keyId": "8ca5c1f4318e5fd8ab18855611cd7f8d",
-    "key": "2cb0e177f020790ab3bc7d5f456baf5e",
-    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Today_TV24_UPUK.png"
-  },
+
   {
     "name": "India News UP",
     "id": "512",
@@ -957,26 +939,16 @@
     "id": "1403",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Republic_Bharat_MOB/WDVLive/index.mpd",
-    "keyId": "b9b432747fc55b41963f4886558e547f",
-    "key": "f796655ca877f1aab3ce27cfab1ac9de",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"NH2JIB-McpdeefqgFRdv1w\",\"kid\":\"ogkur9pKUROTaeeKFmP3bA\"},{\"kty\":\"oct\",\"k\":\"bRNgK50SvVO-KajoWfVvig\",\"kid\":\"kbtV_kAuWfKlejMIHtMizA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Republic_Bharat.png"
   },
-  {
-    "name": "BBC News Hindi",
-    "id": "1431",
-    "category": "News",
-    "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/BBC_Hindi_MOB/WDVLive/index.mpd",
-    "keyId": "2459b3f712df5ffba80a1b7431b0d79f",
-    "key": "57fe39c81024093c17b540891b82f220",
-    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/BBC_Hindi.png"
-  },
+  
   {
     "name": "TV9 Bharatvarsh",
     "id": "1251",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/TV9_Bharatvarsh_MOB/WDVLive/index.mpd",
-    "keyId": "1c1adc382e8552f7ac5a0315fce55420",
-    "key": "b20449b89c8ca7bb48ac58eacb014129",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"CIYxyirTjbMHRAjv88i5lg\",\"kid\":\"vH9zEw0cWr26hJosC0rSHA\"},{\"kty\":\"oct\",\"k\":\"IIsiwhtiODFim1YKAi2nVg\",\"kid\":\"gsS8PNtIWlGERngTXygKKA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Bharatvarsh.png"
   },
   {
@@ -993,8 +965,7 @@
     "id": "936",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/News_1_India_MOB/WDVLive/index.mpd",
-    "keyId": "17943f37cc55576a96b99c61f0c43511",
-    "key": "0566f0f5c1d58c8a4ff862e6f9784b10",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"TO33jRmNCUk6DIUzeQyDLw\",\"kid\":\"_BkKEQpdXT2md82VyJr5PA\"},{\"kty\":\"oct\",\"k\":\"YNdEAl8OlDXE6mj9MX-DJQ\",\"kid\":\"9iOFe2xwWsmujp0JXJQkmw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_1_India.png"
   },
   {
@@ -1002,8 +973,7 @@
     "id": "804",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Samachar_Plus_MOB/WDVLive/index.mpd",
-    "keyId": "cf7890a6268e5fde8c31165d985429fb",
-    "key": "dd97f93c5eed1c46be22f69e513e74d2",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"Wb1pdjvhMk_RVyp9yQGWRg\",\"kid\":\"43EOIJXmVXaMsI1iBjAEHQ\"},{\"kty\":\"oct\",\"k\":\"grqdCaCAQoeFi_ivIooSQw\",\"kid\":\"4aBZt-C-VSmNPx-84pdkzw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Samachar_Plus.png"
   },
   {
@@ -1011,8 +981,7 @@
     "id": "652",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_SANGAM_MOB/WDVLive/index.mpd",
-    "keyId": "2105c1b37d2657e48bc856506c387e10",
-    "key": "b74a42edb18e6833c71ff3f9c663fb49",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"0min07LE5Z1zNdfsLmb0iQ\",\"kid\":\"b38Vr3TeVBGREOdgf1okeA\"},{\"kty\":\"oct\",\"k\":\"3ZvxxsvGvmXYqwtjhZS_NQ\",\"kid\":\"KHPhgbDvVEWWUp20XJ3zfA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_SANGAM.png"
   },
   {
@@ -1029,8 +998,7 @@
     "id": "498",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/India_news_MOB/WDVLive/index.mpd",
-    "keyId": "8b7c7fdeb7595cf5a21a85684b457d9a",
-    "key": "ec530053a25bdd83810397d751edfa4c",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"5Vu7q1sQZsxy0yBx9DQNAw\",\"kid\":\"aO6Iz4VgVQy5qVfxYxBHuA\"},{\"kty\":\"oct\",\"k\":\"OQjr3Feoy0IjS93_S3wb5g\",\"kid\":\"TWo81fvJWduFDFOtaqqXOA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/India_news.png"
   },
   {
@@ -1038,8 +1006,7 @@
     "id": "203",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/DD_News_MOB/WDVLive/index.mpd",
-    "keyId": "a2ba53a892b45061a32eb2f6e0a0e301",
-    "key": "d53ff9aa39871f6ef4a0cf0a4f1899f4",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"7mS9KuxC29WPqrJV8bLkOg\",\"kid\":\"_WQKni2YXRecxDzQzgW6YA\"},{\"kty\":\"oct\",\"k\":\"7nZpNf-UTOe-Ad0nU-dbDQ\",\"kid\":\"YjlcFPo8VxWuzk7RLK6how\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_News.png"
   },
   {
@@ -1047,8 +1014,7 @@
     "id": "202",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/DD_National_MOB/WDVLive/index.mpd",
-    "keyId": "94de6872c91153af8ed28a60a9a68620",
-    "key": "d02b1539ff994afc78f043bcd178ccc6",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"9sUJgumkDt8WJVdxQRMh7w\",\"kid\":\"RRPTXzvOXaixfDb5uVumHA\"},{\"kty\":\"oct\",\"k\":\"_Ypny-mqGT3yN94PdIrBHg\",\"kid\":\"9GOyAxxeUzaeo715jnalUA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_National.png"
   },
   {
@@ -1074,8 +1040,7 @@
     "id": "1906",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Times_Now_Navbharat_MOB/WDVLive/index.mpd",
-    "keyId": "5c7aefea23465ce79facbb77ab5484db",
-    "key": "9585dc9219fda0a8a561a5460b21e8f3",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"6dEV31dj75jrTL2X2cSVFw\",\"kid\":\"3qjmKeT1WtGmBtiIxl_xyA\"},{\"kty\":\"oct\",\"k\":\"jrUf6ugGqp1fuuRdYkVsFQ\",\"kid\":\"y4tE1WhEVH2p_Dgpni_JoQ\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Times_Now_Navbharat.png"
   },
   {
@@ -1083,8 +1048,7 @@
     "id": "659",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Rajasthan_MOB/WDVLive/index.mpd",
-    "keyId": "8f93e68cfa7e533082c24ae11049b7e1",
-    "key": "576e7aece30f1840937fa93a02cd0a1f",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"mIxBWJ6IG3rOjrVp4qhfMQ\",\"kid\":\"0mL1DJ5yXd-dz_HhMNXfsw\"},{\"kty\":\"oct\",\"k\":\"-u-5Udo9SpKK8ncPCQVbVw\",\"kid\":\"EET5bTQjXA6eq3gH32c7Ig\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Rajasthan.png"
   },
   {
@@ -1103,15 +1067,14 @@
     "url": "https://nw18live.cdn.jio.com/bpk-tv/Kadak_NW18_MOB/output01/index.m3u8",
     "keyId": "null",
     "key": "null",
-    "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kadak_NW18.png"
+    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/9532d6950be2155f1359d643a855dd05.png"
   },
   {
     "name": "Kadak",
     "id": "3502",
     "category": "News",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Kadak_MOB/WDVLive/index.mpd",
-    "keyId": "b780fccc76765f499ed761f7b7de9677",
-    "key": "114a7d95c0d3fd66bdb7acbb445abedc",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"58YrmMXRHzHqjZeAa6RACQ\",\"kid\":\"wK14VcZRVH6AtpLlxBmITA\"},{\"kty\":\"oct\",\"k\":\"jJwpqyafrlXAK5GtNQHzLA\",\"kid\":\"FGlrJtj3ViqBVJGJyULUcw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kadak.png"
   },
   {

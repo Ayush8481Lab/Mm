@@ -136,7 +136,6 @@
     "id": "1136",
     "category": "Movies",
     "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Utsav_Movies_MOB/WDVLive/index.mpd",
-    "keyId": "5c4f38f647fa590f9904947fd5d1afb9",
 "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"xUW0kzInsR5fsD9KPbYpIA\",\"kid\":\"DIps5gezVAOHTqlXK7NfeA\"},{\"kty\":\"oct\",\"k\":\"vRk1oDSGjHqyn6ldiqXT4A\",\"kid\":\"_LyMrWfhX-K1_x1Iik7g-Q\"},{\"kty\":\"oct\",\"k\":\"1omV2LqaTiN9CU-OBQcGEg\",\"kid\":\"1kZRMaohXzqyN4J_IWWZKA\"},{\"kty\":\"oct\",\"k\":\"HoysN70pZe4plONGIbhNkQ\",\"kid\":\"JcPcoZ_tU121Iz44WdT1gg\"},{\"kty\":\"oct\",\"k\":\"uYsfMPXaDPGfv_J_NT5B0Q\",\"kid\":\"RN3LH8GqWdiYskBGeEHmbA\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Utsav_Movies.png"
   },
@@ -154,8 +153,7 @@
     "id": "482",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Cineplex_MOB/WDVLive/index.mpd",
-    "keyId": "null",
-    "key": "null",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"EYw42KBYlxd24F3bBe_ZGA\",\"kid\":\"ZsxOjx_1Xmaik1u6edPi_w\"},{\"kty\":\"oct\",\"k\":\"XKc68HovGVzLKennd_GEjw\",\"kid\":\"eLUlWr-cUgmd-o7oQtbOqQ\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Cineplex.png"
   },
     {
@@ -163,8 +161,7 @@
     "id": "1450",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsCineplexSuperhit_MOB/WDVLive/index.mpd",
-    "keyId": "4480bdbec1b05f5bb6f2227d4284f045",
-    "key": "021ff731e742f4b30a54323eadc552ab",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"hK0PlQVZk3_9Nl3N_K44eg\",\"kid\":\"cFiHeQ6KWtypQ8TW2Tljgg\"},{\"kty\":\"oct\",\"k\":\"sq4xQtR_u__-qKVYbB4lUg\",\"kid\":\"bzsgC-ULXO-YdnkozTKnQw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexSuperhit.png"
   },
   {
@@ -172,8 +169,7 @@
     "id": "1763",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsCineplexBollywood_MOB/WDVLive/index.mpd",
-    "keyId": "ad4dfcf1265153978f8d62e9bc6f8482",
-    "key": "9f711591ae7d1a5e3e93f27e509a47f5",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"h1Z-I6G7dWWIP2p3IK0cSQ\",\"kid\":\"GaMHFc1RXy24LsJrrD_fTQ\"},{\"kty\":\"oct\",\"k\":\"a9RGNcMedNyksoUyRn7PVg\",\"kid\":\"gin8AUsbXxW67RAh_hba8g\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexBollywood.png"
   },
   {
@@ -289,8 +285,7 @@
     "id": "1393",
     "category": "Movies",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/SonyWAH_MOB/WDVLive/index.mpd",
-    "keyId": "336eb0b114415971a745af85368c8a7c",
-    "key": "4dc9974ddfec2c6da275acd6d617661b",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"G_VKQe7U1wm5-ce_cA9ZfA\",\"kid\":\"HEDnhbuMUA676NG1cCwsQA\"},{\"kty\":\"oct\",\"k\":\"EdBwOGabvYjVT7hKJWEixA\",\"kid\":\"SQDpc91wXzSB8eklO6neQw\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyWAH.png"
   },
   {
@@ -424,8 +419,7 @@
     "id": "279",
     "category": "Shows",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/ColorsRishtey_MOB/WDVLive/index.mpd",
-    "keyId": "baf92e22e64d5de39d46ddb024cb589b",
-    "key": "b19a35807713524b7698bf55cc47dee6",
+"license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"GxrN7TjxtMN6Ew3ZlBRCeg\",\"kid\":\"0Nrjb8WJXku9pCEocGPOiQ\"},{\"kty\":\"oct\",\"k\":\"YylES8Ev_qMPYNeOlVj8Ng\",\"kid\":\"OvH8e4BEXXy1DFlgxb7Cmg\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsRishtey.png"
   },
   {
@@ -471,8 +465,7 @@
     "id": "1368",
     "category": "Shows",
     "url": "https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_SD_MOB/WDVLive/index.mpd",
-    "keyId": "5727d2eea91255a3abcad8bf6e97cee6",
-    "key": "66e77c7cf5c7f654c68f05455f44fea0",
+    "license": "{\"keys\":[{\"kty\":\"oct\",\"k\":\"2r-udQA2AJ3tr-Ut6yCskQ\",\"kid\":\"8KztvLXeWdaWjbd1SaHeIA\"},{\"kty\":\"oct\",\"k\":\"ADkcsMwvFDkZVRg3geQNtw\",\"kid\":\"0kdP2ZVJWr2XK8YlLx_F5g\"}],\"type\":\"temporary\"}",
     "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_SD.png"
   },
   {
